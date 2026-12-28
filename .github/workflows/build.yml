@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o ZeyyMOBS.zip
+      - run: unzip -o ZeyyMOBS-0.5.0-source.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
